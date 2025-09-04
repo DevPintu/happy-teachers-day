@@ -32,7 +32,7 @@ body {
 
 .line {
   margin: 0.5rem 0;
-  font-size: 1rem;
+  font-size: clamp(1rem, 2vw, 1.5rem);
   line-height: 1.4;
 }
 
@@ -57,14 +57,16 @@ button {
   color: #111;
   font-weight: bold;
   font-family: inherit;
-  font-size: 1rem;
+  font-size: clamp(1rem, 2vw, 1.5rem);
   cursor: pointer;
   transition: background 0.3s ease;
 }
 
 button:hover {
   background-color: #00cc66;
+  box-shadow: 0 0 10px #00ff88;
 }
+
 
 .response {
   display: none;
@@ -86,9 +88,10 @@ button:hover {
 <body>
 
   <div class="terminal">
-    <div class="line">> Hello, Sir/Ma'am 👋</div>
+    <div class="line">> Hello, Akash Sir 👋</div>
     <div class="line">> Just a quick command from your student:</div>
     <div class="line">> <strong>execute("Happy Teacher's Day! 🎉")</strong></div>
+    <div class="line">> <strong>execute("Happy Birthday Sir! 🎉")</strong></div>
     <div class="line">> </div>
     <div class="line">> You've committed knowledge → pushed it to my brain → and merged confidence into my journey.</div>
     <div class="line">> console.log("Thank you for being an amazing mentor.")</div>
@@ -114,3 +117,4 @@ button:hover {
 
 </body>
 </html>
+
