@@ -1,0 +1,116 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Teacher's Day</title>
+  <style>
+    :root {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background-color: #0f0f0f;
+  color: #00ff88;
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.terminal {
+  background: #111;
+  border: 0.125rem solid #00ff88;
+  padding: 2rem;
+  max-width: 90vw;
+  width: 42rem; 
+  box-shadow: 0 0 1.25rem #00ff88;
+}
+
+.line {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.cursor {
+  display: inline-block;
+  width: 0.625rem;  
+  height: 1.25rem;  
+  background: #00ff88;
+  animation: blink 1s step-start infinite;
+  vertical-align: bottom;
+}
+
+@keyframes blink {
+  50% { background: transparent; }
+}
+
+button {
+  margin-top: 2rem;
+  padding: 0.625rem 1.25rem;  
+  background-color: #00ff88;
+  border: none;
+  color: #111;
+  font-weight: bold;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #00cc66;
+}
+
+.response {
+  display: none;
+  margin-top: 1.25rem;  
+  border-top: 1px dashed #00ff88;
+  padding-top: 0.625rem; 
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <div class="terminal">
+    <div class="line">> Hello, Sir/Ma'am 👋</div>
+    <div class="line">> Just a quick command from your student:</div>
+    <div class="line">> <strong>execute("Happy Teacher's Day! 🎉")</strong></div>
+    <div class="line">> </div>
+    <div class="line">> You've committed knowledge → pushed it to my brain → and merged confidence into my journey.</div>
+    <div class="line">> console.log("Thank you for being an amazing mentor.")</div>
+    <div class="line">> Wishing you a day filled with appreciation and joy.</div>
+    <div class="line">> With respect & gratitude,</div>
+    <div class="line">> — Your Dev-in-Progress 🚀</div>
+    <div class="line"><span class="cursor"></span></div>
+
+    <button onclick="showMessage()">Send Virtual Hug 🤗</button>
+
+    <div id="response" class="response">
+      <div class="line">> Received: Virtual hug successfully delivered. 💚</div>
+      <div class="line">> Response: Teacher smiling detected 😄</div>
+    </div>
+  </div>
+
+  <script>
+    function showMessage() {
+      const res = document.getElementById("response");
+      res.style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
